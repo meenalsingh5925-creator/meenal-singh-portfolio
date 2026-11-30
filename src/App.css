@@ -527,8 +527,9 @@ p {
 }
 
 .about-copy {
-  max-width: 900px;
-  margin: 0 auto;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
   line-height: 1.9;
   text-align: left;
 }
@@ -537,8 +538,8 @@ p {
   color: var(--muted);
   font-size: 15px;
   line-height: 2;
-  margin-top: 0;
-  margin-bottom: 20px;
+  margin: 0 0 20px 0;
+  text-align: left;
 }
 
 .text-link {
