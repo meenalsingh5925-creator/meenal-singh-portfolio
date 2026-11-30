@@ -180,7 +180,7 @@ function App() {
           ))}
           <a
             className="nav-cta"
-            href="https://linkedin.com/in/meenal-singh-b49b643a"
+            href="https://linkedin.com/in/meenal-singh-b49b643a6"
             target="_blank"
             rel="noreferrer"
             onClick={closeMenu}
