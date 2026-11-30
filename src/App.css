@@ -511,7 +511,7 @@ p {
 
 .about-layout > div:first-child {
   padding: 12px 0 0;
-  text-align: center;
+  text-align: left;
 }
 
 .about-layout h2 {
