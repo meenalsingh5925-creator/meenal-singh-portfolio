@@ -565,13 +565,10 @@ function App() {
                 professional profile.
               </p>
             </div>
-            <a
-              href="/Meenal%20Singh%20Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="button button-primary"
-              >
-              Download Resume ↓
+            <a 
+              href="#contact" 
+              className="button button-primary">
+              Request my resume ↗
             </a>
           </div>
         </section>
