@@ -263,9 +263,7 @@ function App() {
           <div className="about-layout">
             <div>
               <h2>
-                Curiosity drives
-                <br />
-                everything I build.
+                Curiosity drives everything I build.
               </h2>
             </div>
 
