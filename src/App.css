@@ -512,7 +512,7 @@ p {
 
 .about-layout > div:first-child {
   padding: 12px 0 0;
-  text-align: left;
+  text-align: center;
   width: 100%;
   max-width: none;
 }
