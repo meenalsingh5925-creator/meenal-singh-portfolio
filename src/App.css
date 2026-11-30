@@ -504,21 +504,28 @@ p {
 
 .about-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
+  grid-template-columns: 1fr;
+  gap: 30px;
   align-items: start;
 }
 
 .about-layout > div:first-child {
-  padding: 12px 0 0 18px;
+  padding: 12px 0 0;
+  text-align: center;
 }
 
 .about-layout h2 {
-  max-width: 490px;
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 30px;
 }
 
 .about-copy {
+  max-width: 900px;
+  margin: 0 auto;
   line-height: 1.9;
+  text-align: center;
 }
 
 .about-copy p {
