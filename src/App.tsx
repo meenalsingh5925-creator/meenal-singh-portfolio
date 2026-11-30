@@ -588,7 +588,7 @@ function App() {
 
           <div className="contact-links">
             <a
-              href="https://linkedin.com/in/meenal-singh-b49b643a"
+              href="https://linkedin.com/in/meenal-singh-b49b643a6"
               target="_blank"
               rel="noreferrer"
             >
