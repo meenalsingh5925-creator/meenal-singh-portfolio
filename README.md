@@ -67,7 +67,7 @@ Explore more projects through my portfolio and GitHub profile.
 
 ## 📬 Connect With Me
 
-- **LinkedIn:** https://www.linkedin.com/in/meenal-singh-b49b643a/
+- **LinkedIn:** https://www.linkedin.com/in/meenal-singh-b49b643a6/
 - **GitHub:** https://github.com/meenalsingh5925-creator
 - **Portfolio:** https://meenal-singh-portfolio.vercel.app/
 
