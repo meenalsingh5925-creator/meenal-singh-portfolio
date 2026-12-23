@@ -57,27 +57,32 @@ const skillGroups = [
   {
     title: "Data Science",
     number: "02",
-    skills: ["Pandas", "NumPy", "Excel", "Statistics"],
+    skills: ["Pandas", "NumPy", "Excel", "Statistics", "EDA", "Data Cleaning", "Data Analysis"],
   },
   {
     title: "Machine Learning",
     number: "03",
-    skills: ["Scikit-learn", "Regression", "Model Evaluation"],
+    skills: ["Scikit-learn", "Regression", "Classification", "Random Forest", "Feature Engineering", "Model Evaluation"],
   },
   {
     title: "AI & NLP",
     number: "04",
-    skills: ["Hugging Face", "GPT-2", "DistilBERT", "Transformers"],
+    skills: ["Hugging Face", "GPT-2", "DistilBERT", "Transformers", "PyTorch", "NLP", "Sentiment Analysis", "Text Generation", "Text Summarisation"],
   },
   {
     title: "Visualization & Frameworks",
     number: "05",
-    skills: ["Matplotlib", "Seaborn", "Streamlit", "Gradio"],
+    skills: ["Matplotlib", "Seaborn", "Plotly", "Streamlit", "Gradio", "Looker Studio", "Dashboard Development"],
   },
   {
-    title: "Tools",
+    title: "Tools & Platforms",
     number: "06",
-    skills: ["Git", "GitHub", "Google Colab"],
+    skills: ["Git", "GitHub", "Google Colab", "Jupyter Notebook", "VS Code"],
+  },
+  {
+    title: "AI Automation & Agentic AI",
+    number: "07",
+    skills: ["FastAPI", "LangGraph", "RAG", "Pydantic", "n8n", "AI Agents", "Prompt Engineering", "API Integration"],
   },
 ];
 
@@ -104,24 +109,6 @@ const achievements = [
     title: "Technothlon 2020",
     detail: "Juniors Squad",
     result: "All India Rank 133 · Silver Certificate",
-  },
-  {
-    number: "02",
-    title: "Technothlon 2021",
-    detail: "Prelims",
-    result: "Participation Certificate",
-  },
-  {
-    number: "03",
-    title: "Homingo Hackathon",
-    detail: "Hackathon Edition 01",
-    result: "Participation · December 2026",
-  },
-  {
-    number: "04",
-    title: "Amazon Build Ship Hackathon",
-    detail: "Hackathon Participation",
-    result: "Participated",
   },
 ];
 
@@ -203,7 +190,6 @@ function App() {
 
   return (
     <div className="portfolio">
-      {/* NAVIGATION */}
       <header className="navbar">
         <a href="#home" className="brand" onClick={closeMenu}>
           <span className="brand-mark">Meenal Singh.</span>
@@ -238,7 +224,6 @@ function App() {
       </header>
 
       <main>
-        {/* HERO */}
         <section className="hero section-wrap" id="home">
           <div className="hero-content">
             <div className="availability">
@@ -303,7 +288,6 @@ function App() {
           <div className="hero-index">SCROLL TO EXPLORE ↓</div>
         </section>
 
-        {/* ABOUT */}
         <section className="section-wrap section" id="about">
           <div className="section-label">01 / ABOUT ME</div>
 
@@ -367,7 +351,6 @@ function App() {
           </div>
         </section>
 
-        {/* EDUCATION */}
         <section className="section-wrap section" id="education">
           <div className="section-label">02 / EDUCATION</div>
           <h2>Where my journey takes shape.</h2>
@@ -464,7 +447,6 @@ function App() {
           </div>
         </section>
 
-        {/* SKILLS */}
         <section className="section-wrap section" id="skills">
           <div className="section-label">03 / WHAT I WORK WITH</div>
           <h2>My technology landscape.</h2>
@@ -488,7 +470,6 @@ function App() {
           </div>
         </section>
 
-        {/* PROJECTS */}
         <section className="section-wrap section" id="projects">
           <div className="section-label">04 / SELECTED WORK</div>
           <div className="section-heading-row">
@@ -542,7 +523,6 @@ function App() {
           </div>
         </section>
 
-        {/* EXPERIENCE */}
         <section className="section-wrap section" id="journey">
           <div className="section-label">05 / EXPERIENCE & ACTIVITIES</div>
           <h2>Beyond the classroom.</h2>
@@ -565,7 +545,6 @@ function App() {
           </div>
         </section>
 
-        {/* ACHIEVEMENTS */}
         <section className="section-wrap section" id="achievements">
           <div className="section-label">06 / ACHIEVEMENTS</div>
           <h2>Milestones along the way.</h2>
@@ -585,7 +564,6 @@ function App() {
           </div>
         </section>
 
-        {/* CERTIFICATES */}
         <section className="section-wrap section" id="certificates">
           <div className="section-label">07 / CERTIFICATIONS & RECOGNITION</div>
           <h2>Certificates & milestones.</h2>
@@ -625,7 +603,6 @@ function App() {
           </div>
         </section>
 
-        {/* RESUME */}
         <section className="section-wrap section" id="resume">
           <div className="resume-panel">
             <div>
@@ -642,7 +619,6 @@ function App() {
           </div>
         </section>
 
-        {/* CONTACT */}
         <section className="section-wrap section contact-section" id="contact">
           <div className="section-label">09 / GET IN TOUCH</div>
           <h2>
@@ -674,7 +650,6 @@ function App() {
         </section>
       </main>
 
-      {/* CERTIFICATE VIEWER */}
       {selectedCertificate && (
         <div
           className="certificate-modal"
@@ -708,7 +683,6 @@ function App() {
         </div>
       )}
 
-      {/* FOOTER */}
       <footer className="footer section-wrap">
         <a href="#home" className="brand-mark">
           Meenal Singh.
