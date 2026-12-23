@@ -1,49 +1,50 @@
-
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "./App.css";
 
 const projects = [
   {
     number: "01",
     title: "RailVision",
-    category: "DATA ANALYTICS / RAILWAY INTELLIGENCE",
+    category: "RAILWAY ANALYTICS / DATA SCIENCE",
     description:
-      "A railway analytics project combining data quality analysis, station prioritisation and demand-related insights to support railway infrastructure planning.",
-    technologies: ["Python", "Pandas", "Streamlit", "Looker Studio"],
+      "A railway analytics project focused on infrastructure analysis, station prioritisation, demand patterns, capacity and data-driven operational insights.",
+    technologies: ["Python", "Pandas", "Data Analysis", "Streamlit", "Looker Studio"],
+    live: "https://railvision-pch7wdfanezqspxzzq4rdq.streamlit.app/",
     github: "https://github.com/meenalsingh5925-creator/RailVision",
-    status: "PROJECT",
+    status: "LIVE PROJECT",
   },
   {
     number: "02",
     title: "Student Performance Dashboard & AI Predictor",
     category: "DATA SCIENCE / MACHINE LEARNING",
     description:
-      "An interactive data science application that analyses student performance, explores academic patterns and predicts student grades using machine learning.",
+      "An interactive application that analyses student performance, explores academic patterns and predicts student grades using machine learning models.",
     technologies: ["Python", "Pandas", "Scikit-learn", "Streamlit"],
     live: "https://student-performance-ai-nvaprhkzhxy7zusfqtuztw.streamlit.app/",
-    github:
-      "https://github.com/meenalsingh5925-creator/student-performance-dashboard-ai-predictor",
+    github: "https://github.com/meenalsingh5925-creator/student-performance-dashboard-ai-predictor",
     status: "LIVE PROJECT",
   },
   {
     number: "03",
-    title: "AI Text Assistant",
+    title: "AI Text Assistant 2.0",
     category: "ARTIFICIAL INTELLIGENCE / NLP",
     description:
-      "An AI-powered text application exploring natural language processing and practical text-based AI features using transformer models.",
-    technologies: ["Python", "Hugging Face", "GPT-2", "DistilBERT"],
-    github: "https://github.com/meenalsingh5925-creator/AI-Text-Assistant",
-    status: "PROJECT",
+      "An enhanced AI-powered text application featuring text generation, sentiment analysis, summarisation, rewriting, keyword extraction and text statistics.",
+    technologies: ["Python", "GPT-2", "DistilBERT", "Transformers", "Streamlit"],
+    live: "https://ai-text-assistant-20-lnunxqwzkjnxegng9gywsr.streamlit.app/",
+    github: "https://github.com/meenalsingh5925-creator/AI-Text-Assistant-2.0",
+    status: "LIVE PROJECT",
   },
   {
     number: "04",
     title: "UrbanPulse",
-    category: "DATA ANALYTICS / URBAN INFRASTRUCTURE",
+    category: "URBAN INFRASTRUCTURE / DATA ANALYTICS",
     description:
-      "An urban infrastructure analysis project focused on exploring city-level data and developing data-driven insights into infrastructure and urban patterns.",
-    technologies: ["Python", "Data Analysis", "Visualization", "Analytics"],
+      "An urban infrastructure analysis project exploring city-level data and presenting analytical insights through interactive visualisations and dashboards.",
+    technologies: ["Python", "Data Analysis", "Visualisation", "Streamlit"],
+    live: "https://urbanpulse-elwv6fjm73njj4rnvqrnav.streamlit.app/",
     github: "https://github.com/meenalsingh5925-creator/UrbanPulse",
-    status: "PROJECT",
+    status: "LIVE PROJECT",
   },
 ];
 
@@ -76,37 +77,7 @@ const skillGroups = [
   {
     title: "Tools",
     number: "06",
-    skills: ["Git", "GitHub", "Google Colab", "Looker Studio"],
-  },
-];
-
-const milestones = [
-  {
-    number: "01",
-    title: "Technothlon 2020",
-    detail: "Juniors Squad",
-    result: "All India Rank 133 · Silver Certificate",
-    image: "/certificates/technothlon-2020.jpg",
-  },
-  {
-    number: "02",
-    title: "Technothlon 2021",
-    detail: "Prelims",
-    result: "Participation",
-    image: "/certificates/technothlon-2021.jpg",
-  },
-  {
-    number: "03",
-    title: "Homingo Hackathon — Edition 01",
-    detail: "National-scale AI Engineering Hackathon",
-    result: "Participation · December 2026",
-    image: "/certificates/homingo-hackathon.jpg",
-  },
-  {
-    number: "04",
-    title: "Amazon Build Ship Hackathon",
-    detail: "Hackathon Participant",
-    result: "Participation",
+    skills: ["Git", "GitHub", "Google Colab"],
   },
 ];
 
@@ -117,40 +88,118 @@ const experiences = [
     organization: "Saavan 2026 · IIT Madras BS Degree Programme",
     description:
       "Contributed to the successful execution of Saavan '26 through sports department activities and event coordination.",
-    image: "/certificates/saavan-2026.jpg",
   },
   {
     date: "IIT MADRAS",
     title: "Event Volunteer",
     organization: "Paradox Badminton League",
     description:
-      "Contributed as an event volunteer for the Paradox Badminton League, supporting event activities and coordination.",
-    image: "/certificates/pbl-volunteer.jpg",
+      "Contributed to the event team and supported the organisation of the badminton league.",
   },
 ];
 
-const certifications = [
+const achievements = [
   {
     number: "01",
-    title:
-      "Getting Started with Hugging Face: Models, Datasets and AI Applications",
-    organization: "IIT Madras BS Degree Programme",
-    date: "16–17 September 2026",
+    title: "Technothlon 2020",
+    detail: "Juniors Squad",
+    result: "All India Rank 133 · Silver Certificate",
+  },
+  {
+    number: "02",
+    title: "Technothlon 2021",
+    detail: "Prelims",
+    result: "Participation Certificate",
+  },
+  {
+    number: "03",
+    title: "Homingo Hackathon",
+    detail: "Hackathon Edition 01",
+    result: "Participation · December 2026",
+  },
+  {
+    number: "04",
+    title: "Amazon Build Ship Hackathon",
+    detail: "Hackathon Participation",
+    result: "Participated",
+  },
+];
+
+const certificates = [
+  {
+    number: "01",
+    title: "Technothlon 2020",
+    subtitle: "AIR 133 · Silver Certificate",
+    image: "/certificates/technothlon-2020.jpg",
+  },
+  {
+    number: "02",
+    title: "Technothlon 2021",
+    subtitle: "Prelims Participation",
+    image: "/certificates/technothlon-2021.jpg",
+  },
+  {
+    number: "03",
+    title: "Homingo Hackathon",
+    subtitle: "Hackathon Edition 01",
+    image: "/certificates/homingo-hackathon.jpg",
+  },
+  {
+    number: "04",
+    title: "Saavan 2026",
+    subtitle: "Certificate of Recognition",
+    image: "/certificates/saavan-2026.jpg",
+  },
+  {
+    number: "05",
+    title: "Paradox Badminton League",
+    subtitle: "Event Volunteer Certificate",
+    image: "/certificates/pbl-volunteer.jpg",
+  },
+  {
+    number: "06",
+    title: "Hugging Face Workshop",
+    subtitle: "Getting Started with Hugging Face",
     image: "/certificates/hugging-face-workshop.jpg",
   },
 ];
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [selectedCertificate, setSelectedCertificate] = useState<string | null>(
-    null
-  );
+  const [selectedCertificate, setSelectedCertificate] = useState<
+    (typeof certificates)[number] | null
+  >(null);
 
   const closeMenu = () => setMenuOpen(false);
 
-  const openCertificate = (image: string) => {
-    setSelectedCertificate(image);
-  };
+  useEffect(() => {
+    if (!selectedCertificate) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setSelectedCertificate(null);
+      }
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = "";
+    };
+  }, [selectedCertificate]);
+
+  const navigation = [
+    ["Home", "#home"],
+    ["About", "#about"],
+    ["Education", "#education"],
+    ["Skills", "#skills"],
+    ["Projects", "#projects"],
+    ["Journey", "#journey"],
+    ["Certificates", "#certificates"],
+    ["Contact", "#contact"],
+  ];
 
   return (
     <div className="portfolio">
@@ -171,22 +220,11 @@ function App() {
         </button>
 
         <nav className={`nav-links ${menuOpen ? "nav-open" : ""}`}>
-          {[
-            ["Home", "#home"],
-            ["About", "#about"],
-            ["Education", "#education"],
-            ["Skills", "#skills"],
-            ["Projects", "#projects"],
-            ["Journey", "#journey"],
-            ["Milestones", "#milestones"],
-            ["Certifications", "#certifications"],
-            ["Contact", "#contact"],
-          ].map(([label, link]) => (
+          {navigation.map(([label, link]) => (
             <a href={link} key={label} onClick={closeMenu}>
               {label}
             </a>
           ))}
-
           <a
             className="nav-cta"
             href="https://linkedin.com/in/meenal-singh-b49b643a6"
@@ -281,7 +319,6 @@ function App() {
                 how data, technology and artificial intelligence can come
                 together to solve meaningful real-world problems.
               </p>
-
               <p>
                 My learning journey has introduced me to programming,
                 statistical thinking, data analysis and machine learning. I
@@ -289,7 +326,6 @@ function App() {
                 models and learning how raw information can be transformed
                 into useful insights.
               </p>
-
               <p>
                 I've explored natural language processing and transformer-based
                 models through projects using Hugging Face, GPT-2 and
@@ -297,20 +333,16 @@ function App() {
                 Scikit-learn and Streamlit to turn concepts into interactive
                 applications.
               </p>
-
               <p>
                 Beyond technical learning, I value collaboration, consistency
                 and learning through experience. Participating in student
-                activities, hackathons and events has helped me explore
-                teamwork, problem-solving and coordination.
+                activities and events has helped me explore teamwork and
+                coordination.
               </p>
-
               <p>
                 I'm currently focused on strengthening my foundations in Data
                 Science and AI/ML, building meaningful projects and continuously
-                growing as a developer. I believe every project is an
-                opportunity to learn something new and improve the way I think
-                and build.
+                growing as a developer.
               </p>
 
               <a href="#education" className="text-link">
@@ -427,7 +459,6 @@ function App() {
                   <strong>Programming & Mathematics</strong>
                   <small>Academic foundations</small>
                 </div>
-                <span className="course-arrow">↗</span>
               </div>
             </div>
           </div>
@@ -460,12 +491,11 @@ function App() {
         {/* PROJECTS */}
         <section className="section-wrap section" id="projects">
           <div className="section-label">04 / SELECTED WORK</div>
-
           <div className="section-heading-row">
             <div>
               <h2>Ideas turned into projects.</h2>
               <p className="section-intro">
-                A collection of my data science, AI and analytics projects.
+                A collection of my data science, AI and analytical applications.
               </p>
             </div>
             <span className="project-count">04 PROJECTS</span>
@@ -499,16 +529,12 @@ function App() {
                   </div>
 
                   <div className="project-links">
-                    {project.live && (
-                      <a href={project.live} target="_blank" rel="noreferrer">
-                        Live Demo ↗
-                      </a>
-                    )}
-                    {project.github && (
-                      <a href={project.github} target="_blank" rel="noreferrer">
-                        GitHub ↗
-                      </a>
-                    )}
+                    <a href={project.live} target="_blank" rel="noreferrer">
+                      Live Demo ↗
+                    </a>
+                    <a href={project.github} target="_blank" rel="noreferrer">
+                      GitHub Repository ↗
+                    </a>
                   </div>
                 </div>
               </article>
@@ -516,102 +542,85 @@ function App() {
           </div>
         </section>
 
-        {/* BEYOND THE CLASSROOM */}
+        {/* EXPERIENCE */}
         <section className="section-wrap section" id="journey">
-          <div className="section-label">05 / BEYOND THE CLASSROOM</div>
-          <h2>Learning through experiences.</h2>
+          <div className="section-label">05 / EXPERIENCE & ACTIVITIES</div>
+          <h2>Beyond the classroom.</h2>
           <p className="section-intro">
-            Student activities, volunteering and event experiences that have
-            contributed to my journey beyond academics.
+            Experiences, teamwork and activities that shape my journey.
           </p>
 
           <div className="timeline">
             {experiences.map((experience, index) => (
               <article className="timeline-item" key={experience.title}>
                 <div className="timeline-marker">{`0${index + 1}`}</div>
-
                 <div className="timeline-content">
                   <span className="mini-label">{experience.date}</span>
                   <h3>{experience.title}</h3>
                   <strong>{experience.organization}</strong>
                   <p>{experience.description}</p>
-
-                  <button
-                    className="certificate-preview-button"
-                    onClick={() => openCertificate(experience.image)}
-                    type="button"
-                  >
-                    View certificate ↗
-                  </button>
                 </div>
               </article>
             ))}
           </div>
         </section>
 
-        {/* MILESTONES */}
-        <section className="section-wrap section" id="milestones">
-          <div className="section-label">06 / MILESTONES</div>
+        {/* ACHIEVEMENTS */}
+        <section className="section-wrap section" id="achievements">
+          <div className="section-label">06 / ACHIEVEMENTS</div>
           <h2>Milestones along the way.</h2>
-          <p className="section-intro">
-            Competitions, hackathons and learning experiences that have been
-            part of my journey.
-          </p>
 
           <div className="achievement-grid">
-            {milestones.map((item) => (
+            {achievements.map((item) => (
               <article className="achievement-card" key={item.number}>
                 <span className="achievement-number">{item.number}</span>
-
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.detail}</p>
                   <strong>{item.result}</strong>
-
-                  {item.image && (
-                    <button
-                      className="certificate-preview-button"
-                      onClick={() => openCertificate(item.image!)}
-                      type="button"
-                    >
-                      View certificate ↗
-                    </button>
-                  )}
                 </div>
-
                 <span className="achievement-star">✳</span>
               </article>
             ))}
           </div>
         </section>
 
-        {/* CERTIFICATIONS */}
-        <section className="section-wrap section" id="certifications">
-          <div className="section-label">07 / CERTIFICATIONS</div>
-          <h2>Workshops & learning.</h2>
+        {/* CERTIFICATES */}
+        <section className="section-wrap section" id="certificates">
+          <div className="section-label">07 / CERTIFICATIONS & RECOGNITION</div>
+          <h2>Certificates & milestones.</h2>
           <p className="section-intro">
-            Workshops and learning experiences that have helped me explore
-            emerging tools and technologies.
+            A collection of certificates from competitions, workshops and
+            activities. Select any certificate to view it in a larger format.
           </p>
 
-          <div className="certifications-grid">
-            {certifications.map((certificate) => (
-              <article className="certification-card" key={certificate.number}>
-                <span className="mini-label">
-                  CERTIFICATE OF PARTICIPATION
-                </span>
-                <h3>{certificate.title}</h3>
-                <p>{certificate.organization}</p>
-                <span className="certification-date">{certificate.date}</span>
-
-                <button
-                  className="certificate-preview-button"
-                  onClick={() => openCertificate(certificate.image)}
-                  type="button"
-                >
-                  View certificate ↗
-                </button>
-              </article>
+          <div className="certificate-grid">
+            {certificates.map((certificate) => (
+              <button
+                className="certificate-card"
+                key={certificate.number}
+                type="button"
+                onClick={() => setSelectedCertificate(certificate)}
+                aria-label={`View ${certificate.title} certificate`}
+              >
+                <div className="certificate-image-wrap">
+                  <img
+                    src={certificate.image}
+                    alt={`${certificate.title} certificate`}
+                    loading="lazy"
+                  />
+                  <span className="certificate-view">VIEW CERTIFICATE ↗</span>
+                </div>
+                <div className="certificate-card-info">
+                  <span className="certificate-number">
+                    {certificate.number}
+                  </span>
+                  <div>
+                    <h3>{certificate.title}</h3>
+                    <p>{certificate.subtitle}</p>
+                  </div>
+                </div>
+              </button>
             ))}
           </div>
         </section>
@@ -623,11 +632,10 @@ function App() {
               <span className="section-label">08 / MY RESUME</span>
               <h2>Let's make something meaningful.</h2>
               <p>
-                Interested in my background, skills and projects? Explore my
-                professional profile.
+                Interested in my background, skills and projects? Connect with
+                me to learn more about my professional profile.
               </p>
             </div>
-
             <a href="#contact" className="button button-primary">
               Request my resume ↗
             </a>
@@ -637,13 +645,11 @@ function App() {
         {/* CONTACT */}
         <section className="section-wrap section contact-section" id="contact">
           <div className="section-label">09 / GET IN TOUCH</div>
-
           <h2>
             Have an opportunity?
             <br />
             <span className="gradient-text">Let's connect.</span>
           </h2>
-
           <p className="section-intro">
             I'm interested in connecting with people working in Data Science,
             Artificial Intelligence and Machine Learning.
@@ -657,7 +663,6 @@ function App() {
             >
               LinkedIn <span>↗</span>
             </a>
-
             <a
               href="https://github.com/meenalsingh5925-creator"
               target="_blank"
@@ -669,29 +674,37 @@ function App() {
         </section>
       </main>
 
-      {/* CERTIFICATE IMAGE VIEWER */}
+      {/* CERTIFICATE VIEWER */}
       {selectedCertificate && (
         <div
           className="certificate-modal"
-          onClick={() => setSelectedCertificate(null)}
           role="dialog"
           aria-modal="true"
-          aria-label="Certificate preview"
+          aria-label={`${selectedCertificate.title} certificate viewer`}
+          onClick={() => setSelectedCertificate(null)}
         >
           <button
             className="certificate-modal-close"
+            type="button"
             onClick={() => setSelectedCertificate(null)}
             aria-label="Close certificate"
-            type="button"
           >
             ✕
           </button>
 
-          <img
-            src={selectedCertificate}
-            alt="Certificate preview"
+          <div
+            className="certificate-modal-content"
             onClick={(event) => event.stopPropagation()}
-          />
+          >
+            <img
+              src={selectedCertificate.image}
+              alt={`${selectedCertificate.title} certificate`}
+            />
+            <div className="certificate-modal-caption">
+              <h3>{selectedCertificate.title}</h3>
+              <p>{selectedCertificate.subtitle}</p>
+            </div>
+          </div>
         </div>
       )}
 
