@@ -57,32 +57,80 @@ const skillGroups = [
   {
     title: "Data Science",
     number: "02",
-    skills: ["Pandas", "NumPy", "Excel", "Statistics", "EDA", "Data Cleaning", "Data Analysis"],
+    skills: [
+      "Pandas",
+      "NumPy",
+      "Excel",
+      "Statistics",
+      "EDA",
+      "Data Cleaning",
+      "Data Analysis",
+    ],
   },
   {
     title: "Machine Learning",
     number: "03",
-    skills: ["Scikit-learn", "Regression", "Classification", "Random Forest", "Feature Engineering", "Model Evaluation"],
+    skills: [
+      "Scikit-learn",
+      "Regression",
+      "Classification",
+      "Random Forest",
+      "Feature Engineering",
+      "Model Evaluation",
+    ],
   },
   {
     title: "AI & NLP",
     number: "04",
-    skills: ["Hugging Face", "GPT-2", "DistilBERT", "Transformers", "PyTorch", "NLP", "Sentiment Analysis", "Text Generation", "Text Summarisation"],
+    skills: [
+      "Hugging Face",
+      "GPT-2",
+      "DistilBERT",
+      "Transformers",
+      "PyTorch",
+      "NLP",
+      "Sentiment Analysis",
+      "Text Generation",
+      "Text Summarisation",
+    ],
   },
   {
     title: "Visualization & Frameworks",
     number: "05",
-    skills: ["Matplotlib", "Seaborn", "Plotly", "Streamlit", "Gradio", "Looker Studio", "Dashboard Development"],
+    skills: [
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Gradio",
+      "Looker Studio",
+      "Dashboard Development",
+    ],
   },
   {
     title: "Tools & Platforms",
     number: "06",
-    skills: ["Git", "GitHub", "Google Colab", "Jupyter Notebook", "VS Code"],
+    skills: [
+      "Git",
+      "GitHub",
+      "Google Colab",
+      "Jupyter Notebook",
+      "VS Code",
+    ],
   },
   {
     title: "AI Automation & Agentic AI",
     number: "07",
-    skills: ["FastAPI", "LangGraph", "RAG", "Pydantic", "n8n", "AI Agents", "Prompt Engineering", "API Integration"],
+    skills: [
+      "FastAPI",
+      "LangGraph",
+      "RAG",
+      "Pydantic",
+      "n8n",
+      "AI Agents",
+      "Prompt Engineering",
+      "API Integration",
+    ],
   },
 ];
 
@@ -115,40 +163,52 @@ const achievements = [
 const certificates = [
   {
     number: "01",
-    title: "Technothlon 2020",
-    subtitle: "AIR 133 · Silver Certificate",
-    image: "/certificates/technothlon-2020.jpg",
+    title: "Hugging Face Workshop",
+    subtitle: "Getting Started with Hugging Face",
+    category: "Technical Certificates",
+    image: "/certificates/hugging-face-workshop.jpg",
   },
   {
     number: "02",
-    title: "Technothlon 2021",
-    subtitle: "Prelims Participation",
-    image: "/certificates/technothlon-2021.jpg",
+    title: "Technothlon 2020",
+    subtitle: "AIR 133 · Silver Certificate",
+    category: "Competitions & Academic Recognition",
+    image: "/certificates/technothlon-2020.jpg",
   },
   {
     number: "03",
-    title: "Homingo Hackathon",
-    subtitle: "Hackathon Edition 01",
-    image: "/certificates/homingo-hackathon.jpg",
+    title: "Technothlon 2021",
+    subtitle: "Prelims Participation",
+    category: "Competitions & Academic Recognition",
+    image: "/certificates/technothlon-2021.jpg",
   },
   {
     number: "04",
-    title: "Saavan 2026",
-    subtitle: "Certificate of Recognition",
-    image: "/certificates/saavan-2026.jpg",
+    title: "Homingo Hackathon",
+    subtitle: "Hackathon Edition 01",
+    category: "Competitions & Academic Recognition",
+    image: "/certificates/homingo-hackathon.jpg",
   },
   {
     number: "05",
-    title: "Paradox Badminton League",
-    subtitle: "Event Volunteer Certificate",
-    image: "/certificates/pbl-volunteer.jpg",
+    title: "Saavan 2026",
+    subtitle: "Certificate of Recognition",
+    category: "Sports & Volunteering",
+    image: "/certificates/saavan-2026.jpg",
   },
   {
     number: "06",
-    title: "Hugging Face Workshop",
-    subtitle: "Getting Started with Hugging Face",
-    image: "/certificates/hugging-face-workshop.jpg",
+    title: "Paradox Badminton League",
+    subtitle: "Event Volunteer Certificate",
+    category: "Sports & Volunteering",
+    image: "/certificates/pbl-volunteer.jpg",
   },
+];
+
+const certificateCategories = [
+  "Technical Certificates",
+  "Competitions & Academic Recognition",
+  "Sports & Volunteering",
 ];
 
 function App() {
@@ -211,6 +271,7 @@ function App() {
               {label}
             </a>
           ))}
+
           <a
             className="nav-cta"
             href="https://linkedin.com/in/meenal-singh-b49b643a6"
@@ -224,6 +285,8 @@ function App() {
       </header>
 
       <main>
+        {/* HERO */}
+
         <section className="hero section-wrap" id="home">
           <div className="hero-content">
             <div className="availability">
@@ -274,12 +337,14 @@ function App() {
             <div className="orb-label orb-label-top">
               ✦ &nbsp; ARTIFICIAL INTELLIGENCE
             </div>
+
             <div className="atom">
               <div className="atom-ring ring-one" />
               <div className="atom-ring ring-two" />
               <div className="atom-ring ring-three" />
               <div className="atom-core" />
             </div>
+
             <div className="orb-label orb-label-bottom">
               ✦ &nbsp; DATA × CREATIVITY
             </div>
@@ -287,6 +352,8 @@ function App() {
 
           <div className="hero-index">SCROLL TO EXPLORE ↓</div>
         </section>
+
+        {/* ABOUT */}
 
         <section className="section-wrap section" id="about">
           <div className="section-label">01 / ABOUT ME</div>
@@ -303,6 +370,7 @@ function App() {
                 how data, technology and artificial intelligence can come
                 together to solve meaningful real-world problems.
               </p>
+
               <p>
                 My learning journey has introduced me to programming,
                 statistical thinking, data analysis and machine learning. I
@@ -310,6 +378,7 @@ function App() {
                 models and learning how raw information can be transformed
                 into useful insights.
               </p>
+
               <p>
                 I've explored natural language processing and transformer-based
                 models through projects using Hugging Face, GPT-2 and
@@ -317,12 +386,14 @@ function App() {
                 Scikit-learn and Streamlit to turn concepts into interactive
                 applications.
               </p>
+
               <p>
                 Beyond technical learning, I value collaboration, consistency
                 and learning through experience. Participating in student
                 activities and events has helped me explore teamwork and
                 coordination.
               </p>
+
               <p>
                 I'm currently focused on strengthening my foundations in Data
                 Science and AI/ML, building meaningful projects and continuously
@@ -340,10 +411,12 @@ function App() {
               <span className="mini-label">CURRENTLY</span>
               <strong>Learning & Building</strong>
             </div>
+
             <div>
               <span className="mini-label">INSTITUTION</span>
               <strong>IIT Madras</strong>
             </div>
+
             <div>
               <span className="mini-label">INTERESTS</span>
               <strong>Data Science · AI · ML</strong>
@@ -351,16 +424,20 @@ function App() {
           </div>
         </section>
 
+        {/* EDUCATION */}
+
         <section className="section-wrap section" id="education">
           <div className="section-label">02 / EDUCATION</div>
           <h2>Where my journey takes shape.</h2>
 
           <div className="education-card">
             <div className="education-symbol">IITM</div>
+
             <div className="education-info">
               <span className="mini-label">CURRENTLY PURSUING</span>
               <h3>Indian Institute of Technology Madras</h3>
               <p>BS in Data Science and Applications</p>
+
               <div className="tag-list">
                 <span>Data Science</span>
                 <span>Statistics</span>
@@ -368,32 +445,39 @@ function App() {
                 <span>Mathematics</span>
               </div>
             </div>
+
             <span className="education-status">UNDERGRADUATE</span>
           </div>
 
           <div className="education-card">
             <div className="education-symbol">XII</div>
+
             <div className="education-info">
               <span className="mini-label">2023</span>
               <h3>Maharishi Vidya Mandir</h3>
               <p>Class 12th · Mandwa Nagar, Basti</p>
+
               <div className="tag-list">
                 <span>Senior Secondary</span>
               </div>
             </div>
+
             <span className="education-status">COMPLETED</span>
           </div>
 
           <div className="education-card">
             <div className="education-symbol">X</div>
+
             <div className="education-info">
               <span className="mini-label">2021</span>
               <h3>Maharishi Vidya Mandir</h3>
               <p>Class 10th · Mandwa Nagar, Basti</p>
+
               <div className="tag-list">
                 <span>Secondary</span>
               </div>
             </div>
+
             <span className="education-status">COMPLETED</span>
           </div>
 
@@ -447,9 +531,12 @@ function App() {
           </div>
         </section>
 
+        {/* SKILLS */}
+
         <section className="section-wrap section" id="skills">
           <div className="section-label">03 / WHAT I WORK WITH</div>
           <h2>My technology landscape.</h2>
+
           <p className="section-intro">
             Technologies and tools I use while learning, experimenting and
             building projects.
@@ -460,6 +547,7 @@ function App() {
               <article className="skill-card" key={group.number}>
                 <span className="skill-number">{group.number}</span>
                 <h3>{group.title}</h3>
+
                 <div className="tag-list">
                   {group.skills.map((skill) => (
                     <span key={skill}>{skill}</span>
@@ -470,8 +558,11 @@ function App() {
           </div>
         </section>
 
+        {/* PROJECTS */}
+
         <section className="section-wrap section" id="projects">
           <div className="section-label">04 / SELECTED WORK</div>
+
           <div className="section-heading-row">
             <div>
               <h2>Ideas turned into projects.</h2>
@@ -479,6 +570,7 @@ function App() {
                 A collection of my data science, AI and analytical applications.
               </p>
             </div>
+
             <span className="project-count">04 PROJECTS</span>
           </div>
 
@@ -510,10 +602,19 @@ function App() {
                   </div>
 
                   <div className="project-links">
-                    <a href={project.live} target="_blank" rel="noreferrer">
+                    <a
+                      href={project.live}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
                       Live Demo ↗
                     </a>
-                    <a href={project.github} target="_blank" rel="noreferrer">
+
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
                       GitHub Repository ↗
                     </a>
                   </div>
@@ -523,9 +624,12 @@ function App() {
           </div>
         </section>
 
+        {/* EXPERIENCE */}
+
         <section className="section-wrap section" id="journey">
           <div className="section-label">05 / EXPERIENCE & ACTIVITIES</div>
           <h2>Beyond the classroom.</h2>
+
           <p className="section-intro">
             Experiences, teamwork and activities that shape my journey.
           </p>
@@ -534,6 +638,7 @@ function App() {
             {experiences.map((experience, index) => (
               <article className="timeline-item" key={experience.title}>
                 <div className="timeline-marker">{`0${index + 1}`}</div>
+
                 <div className="timeline-content">
                   <span className="mini-label">{experience.date}</span>
                   <h3>{experience.title}</h3>
@@ -545,6 +650,8 @@ function App() {
           </div>
         </section>
 
+        {/* ACHIEVEMENTS */}
+
         <section className="section-wrap section" id="achievements">
           <div className="section-label">06 / ACHIEVEMENTS</div>
           <h2>Milestones along the way.</h2>
@@ -553,79 +660,117 @@ function App() {
             {achievements.map((item) => (
               <article className="achievement-card" key={item.number}>
                 <span className="achievement-number">{item.number}</span>
+
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.detail}</p>
                   <strong>{item.result}</strong>
                 </div>
+
                 <span className="achievement-star">✳</span>
               </article>
             ))}
           </div>
         </section>
 
+        {/* CERTIFICATES — SEPARATE CATEGORIES */}
+
         <section className="section-wrap section" id="certificates">
-          <div className="section-label">07 / CERTIFICATIONS & RECOGNITION</div>
-          <h2>Certificates & milestones.</h2>
+          <div className="section-label">07 / CERTIFICATES & RECOGNITION</div>
+
+          <h2>Learning, achievements & experiences.</h2>
+
           <p className="section-intro">
-            A collection of certificates from competitions, workshops and
-            activities. Select any certificate to view it in a larger format.
+            A collection of technical learning, academic competitions,
+            and extracurricular contributions.
           </p>
 
-          <div className="certificate-grid">
-            {certificates.map((certificate) => (
-              <button
-                className="certificate-card"
-                key={certificate.number}
-                type="button"
-                onClick={() => setSelectedCertificate(certificate)}
-                aria-label={`View ${certificate.title} certificate`}
-              >
-                <div className="certificate-image-wrap">
-                  <img
-                    src={certificate.image}
-                    alt={`${certificate.title} certificate`}
-                    loading="lazy"
-                  />
-                  <span className="certificate-view">VIEW CERTIFICATE ↗</span>
-                </div>
-                <div className="certificate-card-info">
-                  <span className="certificate-number">
-                    {certificate.number}
+          {certificateCategories.map((category) => {
+            const categoryCertificates = certificates.filter(
+              (certificate) => certificate.category === category
+            );
+
+            return (
+              <div className="certificate-category" key={category}>
+                <div className="certificate-category-heading">
+                  <h3>{category}</h3>
+
+                  <span>
+                    {String(categoryCertificates.length).padStart(2, "0")}{" "}
+                    CERTIFICATES
                   </span>
-                  <div>
-                    <h3>{certificate.title}</h3>
-                    <p>{certificate.subtitle}</p>
-                  </div>
                 </div>
-              </button>
-            ))}
-          </div>
+
+                <div className="certificate-grid">
+                  {categoryCertificates.map((certificate) => (
+                    <button
+                      className="certificate-card"
+                      key={certificate.number}
+                      type="button"
+                      onClick={() => setSelectedCertificate(certificate)}
+                      aria-label={`View ${certificate.title} certificate`}
+                    >
+                      <div className="certificate-image-wrap">
+                        <img
+                          src={certificate.image}
+                          alt={`${certificate.title} certificate`}
+                          loading="lazy"
+                        />
+
+                        <span className="certificate-view">
+                          VIEW CERTIFICATE ↗
+                        </span>
+                      </div>
+
+                      <div className="certificate-card-info">
+                        <span className="certificate-number">
+                          {certificate.number}
+                        </span>
+
+                        <div>
+                          <h3>{certificate.title}</h3>
+                          <p>{certificate.subtitle}</p>
+                        </div>
+                      </div>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
         </section>
+
+        {/* RESUME */}
 
         <section className="section-wrap section" id="resume">
           <div className="resume-panel">
             <div>
               <span className="section-label">08 / MY RESUME</span>
               <h2>Let's make something meaningful.</h2>
+
               <p>
                 Interested in my background, skills and projects? Connect with
                 me to learn more about my professional profile.
               </p>
             </div>
+
             <a href="#contact" className="button button-primary">
               Request my resume ↗
             </a>
           </div>
         </section>
 
+        {/* CONTACT */}
+
         <section className="section-wrap section contact-section" id="contact">
           <div className="section-label">09 / GET IN TOUCH</div>
+
           <h2>
             Have an opportunity?
             <br />
             <span className="gradient-text">Let's connect.</span>
           </h2>
+
           <p className="section-intro">
             I'm interested in connecting with people working in Data Science,
             Artificial Intelligence and Machine Learning.
@@ -639,6 +784,7 @@ function App() {
             >
               LinkedIn <span>↗</span>
             </a>
+
             <a
               href="https://github.com/meenalsingh5925-creator"
               target="_blank"
@@ -649,6 +795,8 @@ function App() {
           </div>
         </section>
       </main>
+
+      {/* CERTIFICATE POPUP */}
 
       {selectedCertificate && (
         <div
@@ -675,6 +823,7 @@ function App() {
               src={selectedCertificate.image}
               alt={`${selectedCertificate.title} certificate`}
             />
+
             <div className="certificate-modal-caption">
               <h3>{selectedCertificate.title}</h3>
               <p>{selectedCertificate.subtitle}</p>
@@ -683,12 +832,17 @@ function App() {
         </div>
       )}
 
+      {/* FOOTER */}
+
       <footer className="footer section-wrap">
         <a href="#home" className="brand-mark">
           Meenal Singh.
         </a>
+
         <p>Designed & built by Meenal Singh.</p>
+
         <a href="#home">BACK TO TOP ↑</a>
+
         <span>© 2026 MEENAL SINGH</span>
       </footer>
     </div>
