@@ -4,72 +4,104 @@ import "./App.css";
 const projects = [
   {
     number: "01",
+    title: "INFRAWISE",
+    category: "INFRASTRUCTURE INTELLIGENCE / DATA ENGINEERING",
+    description:
+      "A data engineering and infrastructure intelligence platform built to bring together structured data workflows, validation, provenance, forecasting, geospatial insights and risk analysis.",
+    technologies: ["Python", "FastAPI", "Next.js", "TypeScript", "Data Engineering", "Vercel", "Render"],
+    live: "https://infrawise.vercel.app/grid-intelligence",
+    github: "https://github.com/meenalsingh5925-creator/INFRAWISE",
+    status: "LIVE PROJECT",
+  },
+  {
+    number: "02",
+    title: "FAULTLINE AI",
+    category: "AI / SOFTWARE RELIABILITY ENGINEERING",
+    description:
+      "An evidence-first reliability intelligence research project that analyses metrics, logs, traces and service dependencies to prioritise potential root causes of software incidents.",
+    technologies: ["Python", "Streamlit", "Pandas", "Anomaly Detection", "Log Analysis", "Trace Analysis", "Graph-based Ranking"],
+    live: "https://faultline-ai-lq6l8dgoqnseig5q5wzdmb.streamlit.app/",
+    github: "https://github.com/meenalsingh5925-creator/FAULTLINE-AI",
+    status: "LIVE PROJECT",
+  },
+  {
+    number: "03",
     title: "RailVision",
     category: "RAILWAY ANALYTICS / DATA SCIENCE",
     description:
-      "A railway analytics project focused on infrastructure analysis, station prioritisation, demand patterns, capacity and data-driven operational insights.",
+      "A railway analytics project focused on ridership trends, infrastructure analysis, station prioritisation, demand patterns and data-driven operational insights.",
     technologies: ["Python", "Pandas", "Data Analysis", "Streamlit", "Looker Studio"],
     live: "https://railvision-pch7wdfanezqspxzzq4rdq.streamlit.app/",
     github: "https://github.com/meenalsingh5925-creator/RailVision",
     status: "LIVE PROJECT",
   },
   {
-    number: "02",
+    number: "04",
     title: "Student Performance Dashboard & AI Predictor",
     category: "DATA SCIENCE / MACHINE LEARNING",
     description:
       "An interactive application that analyses student performance, explores academic patterns and predicts student grades using machine learning models.",
-    technologies: ["Python", "Pandas", "Scikit-learn", "Streamlit"],
+    technologies: ["Python", "Pandas", "Scikit-learn", "Linear Regression", "Random Forest", "Streamlit"],
     live: "https://student-performance-ai-nvaprhkzhxy7zusfqtuztw.streamlit.app/",
     github: "https://github.com/meenalsingh5925-creator/student-performance-dashboard-ai-predictor",
     status: "LIVE PROJECT",
   },
   {
-    number: "03",
-    title: "AI Text Assistant 2.0",
-    category: "ARTIFICIAL INTELLIGENCE / NLP",
-    description:
-      "An enhanced AI-powered text application featuring text generation, sentiment analysis, summarisation, rewriting, keyword extraction and text statistics.",
-    technologies: ["Python", "GPT-2", "DistilBERT", "Transformers", "Streamlit"],
-    live: "https://ai-text-assistant-20-lnunxqwzkjnxegng9gywsr.streamlit.app/",
-    github: "https://github.com/meenalsingh5925-creator/AI-Text-Assistant-2.0",
-    status: "LIVE PROJECT",
-  },
-  {
-    number: "04",
+    number: "05",
     title: "UrbanPulse",
     category: "URBAN INFRASTRUCTURE / DATA ANALYTICS",
     description:
       "An urban infrastructure analysis project exploring city-level data and presenting analytical insights through interactive visualisations and dashboards.",
-    technologies: ["Python", "Data Analysis", "Visualisation", "Streamlit"],
+    technologies: ["Python", "Data Analysis", "Data Visualisation", "Streamlit"],
     live: "https://urbanpulse-elwv6fjm73njj4rnvqrnav.streamlit.app/",
     github: "https://github.com/meenalsingh5925-creator/UrbanPulse",
+    status: "LIVE PROJECT",
+  },
+  {
+    number: "06",
+    title: "AI Text Assistant 2.0",
+    category: "ARTIFICIAL INTELLIGENCE / NLP",
+    description:
+      "An AI-powered text application featuring text generation, sentiment analysis, summarisation, rewriting, keyword extraction and text statistics using transformer-based models.",
+    technologies: ["Python", "GPT-2", "DistilBERT", "Hugging Face", "Transformers", "Streamlit"],
+    live: "https://ai-text-assistant-20-lnunxqwzkjnxegng9gywsr.streamlit.app/",
+    github: "https://github.com/meenalsingh5925-creator/AI-Text-Assistant-2.0",
     status: "LIVE PROJECT",
   },
 ];
 
 const skillGroups = [
   {
-    title: "Programming",
+    title: "Programming Languages",
     number: "01",
-    skills: ["Python", "SQL", "HTML", "CSS"],
+    skills: ["Python", "SQL", "JavaScript", "TypeScript"],
   },
   {
-    title: "Data Science",
+    title: "Frontend Development",
     number: "02",
+    skills: ["HTML", "CSS", "React", "Next.js"],
+  },
+  {
+    title: "Backend & APIs",
+    number: "03",
+    skills: ["FastAPI", "REST APIs", "API Integration"],
+  },
+  {
+    title: "Data Engineering & Analysis",
+    number: "04",
     skills: [
       "Pandas",
       "NumPy",
-      "Excel",
-      "Statistics",
-      "EDA",
+      "ETL Workflows",
+      "Data Validation",
       "Data Cleaning",
-      "Data Analysis",
+      "Exploratory Data Analysis",
+      "Statistics",
     ],
   },
   {
-    title: "Machine Learning",
-    number: "03",
+    title: "Machine Learning & AI",
+    number: "05",
     skills: [
       "Scikit-learn",
       "Regression",
@@ -77,59 +109,36 @@ const skillGroups = [
       "Random Forest",
       "Feature Engineering",
       "Model Evaluation",
-    ],
-  },
-  {
-    title: "AI & NLP",
-    number: "04",
-    skills: [
-      "Hugging Face",
       "GPT-2",
       "DistilBERT",
       "Transformers",
-      "PyTorch",
       "NLP",
-      "Sentiment Analysis",
-      "Text Generation",
-      "Text Summarisation",
     ],
   },
   {
-    title: "Visualization & Frameworks",
-    number: "05",
+    title: "Data Visualisation",
+    number: "06",
     skills: [
       "Matplotlib",
       "Seaborn",
       "Plotly",
       "Streamlit",
-      "Gradio",
       "Looker Studio",
       "Dashboard Development",
     ],
   },
   {
-    title: "Tools & Platforms",
-    number: "06",
+    title: "Tools & Deployment",
+    number: "07",
     skills: [
       "Git",
       "GitHub",
       "Google Colab",
       "Jupyter Notebook",
       "VS Code",
-    ],
-  },
-  {
-    title: "AI Automation & Agentic AI",
-    number: "07",
-    skills: [
-      "FastAPI",
-      "LangGraph",
-      "RAG",
-      "Pydantic",
-      "n8n",
-      "AI Agents",
-      "Prompt Engineering",
-      "API Integration",
+      "Vercel",
+      "Render",
+      "Streamlit Cloud",
     ],
   },
 ];
@@ -538,8 +547,8 @@ function App() {
           <h2>My technology landscape.</h2>
 
           <p className="section-intro">
-            Technologies and tools I use while learning, experimenting and
-            building projects.
+            A practical toolkit across software development, data engineering,
+            analytics and machine learning—built through coursework and projects.
           </p>
 
           <div className="skills-grid">
@@ -567,11 +576,12 @@ function App() {
             <div>
               <h2>Ideas turned into projects.</h2>
               <p className="section-intro">
-                A collection of my data science, AI and analytical applications.
+                Selected work across infrastructure intelligence, data engineering,
+                software reliability, data science and AI.
               </p>
             </div>
 
-            <span className="project-count">04 PROJECTS</span>
+            <span className="project-count">06 PROJECTS</span>
           </div>
 
           <div className="projects-grid">
@@ -621,6 +631,17 @@ function App() {
                 </div>
               </article>
             ))}
+          </div>
+
+          <div className="github-more-projects">
+            <a
+              href="https://github.com/meenalsingh5925-creator"
+              className="button button-secondary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              More Projects on GitHub ↗
+            </a>
           </div>
         </section>
 
