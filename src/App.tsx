@@ -367,48 +367,52 @@ function App() {
         <section className="section-wrap section" id="about">
           <div className="section-label">01 / ABOUT ME</div>
 
+          <div className="about-text">
+ 
           <div className="about-layout">
             <div>
               <h2>Curiosity drives everything I build.</h2>
             </div>
 
-            <div className="about-copy">
+            <div className="about-text">
               <p>
-                I'm Meenal Singh, currently pursuing a BS in Data Science and
-                Applications from IIT Madras. I'm interested in understanding
-                how data, technology and artificial intelligence can come
-                together to solve meaningful real-world problems.
+                I am a Data Science and Applications student at IIT Madras, driven by
+                the intersection of intelligent systems, data, and software engineering.
               </p>
-
+              
               <p>
-                My learning journey has introduced me to programming,
-                statistical thinking, data analysis and machine learning. I
-                enjoy exploring datasets, identifying patterns, understanding
-                models and learning how raw information can be transformed
-                into useful insights.
+                My interests lie in building data-intensive applications, developing
+                machine learning solutions, and engineering systems that transform
+                complex information into actionable intelligence. I enjoy working
+                across the entire development lifecycle — from data acquisition,
+                processing, and analytical modelling to backend architecture,
+                frontend development, and deployment.
               </p>
-
+              
               <p>
-                I've explored natural language processing and transformer-based
-                models through projects using Hugging Face, GPT-2 and
-                DistilBERT. I've also worked with Python, Pandas, NumPy,
-                Scikit-learn and Streamlit to turn concepts into interactive
-                applications.
+                My project work includes <strong>INFRAWISE</strong>, an infrastructure
+                intelligence platform; <strong>FAULTLINE AI</strong>, an evidence-driven
+                software reliability research system; and <strong>RailVision</strong>,
+                a railway analytics and demand intelligence platform. Each reflects
+                my approach to solving practical problems through structured
+                engineering, analytical thinking, and experimentation.
               </p>
-
+            
               <p>
-                Beyond technical learning, I value collaboration, consistency
-                and learning through experience. Participating in student
-                activities and events has helped me explore teamwork and
-                coordination.
+                I believe in learning by building — exploring technologies beyond
+                the classroom, understanding systems at a deeper level, and
+                continuously refining my ability to engineer reliable, scalable,
+                and meaningful solutions.
               </p>
-
+              
               <p>
-                I'm currently focused on strengthening my foundations in Data
-                Science and AI/ML, building meaningful projects and continuously
-                growing as a developer.
+                Currently, I am focused on advancing my expertise in{" "}
+                <strong>AI/ML, Data Science, Data Engineering, and Full-Stack
+                  Development</strong>, while seeking opportunities to contribute to
+                challenging, real-world engineering problems.
               </p>
-
+            </div>
+           
               <a href="#education" className="text-link">
                 Explore my journey ↗
               </a>
@@ -489,56 +493,6 @@ function App() {
 
             <span className="education-status">COMPLETED</span>
           </div>
-
-          <div className="coursework">
-            <div>
-              <span className="mini-label">ACADEMIC LEARNING</span>
-              <h3>Coursework & Foundations</h3>
-              <p>
-                Academic coursework and concepts that contribute to my
-                foundation in Data Science.
-              </p>
-            </div>
-
-            <div className="course-list">
-              <a
-                className="course-item"
-                href="https://github.com/meenalsingh5925-creator/Statistics-coursework-"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <span>01</span>
-                <div>
-                  <strong>Statistics 1</strong>
-                  <small>IIT Madras coursework</small>
-                </div>
-                <span className="course-arrow">↗</span>
-              </a>
-
-              <a
-                className="course-item"
-                href="https://github.com/meenalsingh5925-creator/Statistics-2-coursework"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <span>02</span>
-                <div>
-                  <strong>Statistics 2</strong>
-                  <small>IIT Madras coursework</small>
-                </div>
-                <span className="course-arrow">↗</span>
-              </a>
-
-              <div className="course-item">
-                <span>03</span>
-                <div>
-                  <strong>Programming & Mathematics</strong>
-                  <small>Academic foundations</small>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
 
         {/* SKILLS */}
 
