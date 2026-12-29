@@ -367,8 +367,6 @@ function App() {
         <section className="section-wrap section" id="about">
           <div className="section-label">01 / ABOUT ME</div>
 
-          <div className="about-text">
- 
           <div className="about-layout">
             <div>
               <h2>Curiosity drives everything I build.</h2>
@@ -376,47 +374,53 @@ function App() {
 
             <div className="about-text">
               <p>
-                I am a Data Science and Applications student at IIT Madras, driven by
-                the intersection of intelligent systems, data, and software engineering.
+                I am a Data Science and Applications student at IIT Madras,
+                driven by the intersection of intelligent systems, data, and
+                software engineering.
               </p>
-              
+
               <p>
-                My interests lie in building data-intensive applications, developing
-                machine learning solutions, and engineering systems that transform
-                complex information into actionable intelligence. I enjoy working
-                across the entire development lifecycle — from data acquisition,
-                processing, and analytical modelling to backend architecture,
-                frontend development, and deployment.
+                My interests lie in building data-intensive applications,
+                developing machine learning solutions, and engineering
+                systems that transform complex information into actionable
+                intelligence. I enjoy working across the entire development
+                lifecycle — from data acquisition, processing, and analytical
+                modelling to backend architecture, frontend development, and
+                deployment.
               </p>
-              
+
               <p>
-                My project work includes <strong>INFRAWISE</strong>, an infrastructure
-                intelligence platform; <strong>FAULTLINE AI</strong>, an evidence-driven
-                software reliability research system; and <strong>RailVision</strong>,
-                a railway analytics and demand intelligence platform. Each reflects
-                my approach to solving practical problems through structured
-                engineering, analytical thinking, and experimentation.
+                My project work includes <strong>INFRAWISE</strong>, an
+                infrastructure intelligence platform;{" "}
+                <strong>FAULTLINE AI</strong>, an evidence-driven software
+                reliability research system; and <strong>RailVision</strong>,
+                a railway analytics and demand intelligence platform. Each
+                reflects my approach to solving practical problems through
+                structured engineering, analytical thinking, and
+                experimentation.
               </p>
-            
+
               <p>
-                I believe in learning by building — exploring technologies beyond
-                the classroom, understanding systems at a deeper level, and
-                continuously refining my ability to engineer reliable, scalable,
-                and meaningful solutions.
+                I believe in learning by building — exploring technologies
+                beyond the classroom, understanding systems at a deeper
+                level, and continuously refining my ability to engineer
+                reliable, scalable, and meaningful solutions.
               </p>
-              
+
               <p>
                 Currently, I am focused on advancing my expertise in{" "}
-                <strong>AI/ML, Data Science, Data Engineering, and Full-Stack
-                  Development</strong>, while seeking opportunities to contribute to
-                challenging, real-world engineering problems.
+                <strong>
+                  AI/ML, Data Science, Data Engineering, and Full-Stack
+                  Development
+                </strong>
+                , while seeking opportunities to contribute to challenging,
+                real-world engineering problems.
               </p>
             </div>
-           
-              <a href="#education" className="text-link">
-                Explore my journey ↗
-              </a>
-            </div>
+
+            <a href="#education" className="text-link">
+              Explore my journey ↗
+            </a>
           </div>
 
           <div className="about-bottom">
@@ -493,6 +497,7 @@ function App() {
 
             <span className="education-status">COMPLETED</span>
           </div>
+        </section>
 
         {/* SKILLS */}
 
@@ -502,7 +507,8 @@ function App() {
 
           <p className="section-intro">
             A practical toolkit across software development, data engineering,
-            analytics and machine learning—built through coursework and projects.
+            analytics and machine learning—built through hands-on projects and
+            continuous learning.
           </p>
 
           <div className="skills-grid">
@@ -530,8 +536,8 @@ function App() {
             <div>
               <h2>Ideas turned into projects.</h2>
               <p className="section-intro">
-                Selected work across infrastructure intelligence, data engineering,
-                software reliability, data science and AI.
+                Selected work across infrastructure intelligence, data
+                engineering, software reliability, data science and AI.
               </p>
             </div>
 
@@ -648,7 +654,7 @@ function App() {
           </div>
         </section>
 
-        {/* CERTIFICATES — SEPARATE CATEGORIES */}
+        {/* CERTIFICATES */}
 
         <section className="section-wrap section" id="certificates">
           <div className="section-label">07 / CERTIFICATES & RECOGNITION</div>
@@ -656,8 +662,8 @@ function App() {
           <h2>Learning, achievements & experiences.</h2>
 
           <p className="section-intro">
-            A collection of technical learning, academic competitions,
-            and extracurricular contributions.
+            A collection of technical learning, academic competitions, and
+            extracurricular contributions.
           </p>
 
           {certificateCategories.map((category) => {
